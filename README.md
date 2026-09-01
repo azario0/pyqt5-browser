@@ -170,6 +170,10 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 **azario0**
 - GitHub: [@azario0](https://github.com/azario0)
 
+## Tutorial
+
+https://softwarejournal.blog/blog/building-desktop-web-browser-python-pyqt5/
+
 ---
 
 ⭐ Star this repository if you find it helpful!
